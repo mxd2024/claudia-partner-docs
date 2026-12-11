@@ -28,7 +28,7 @@
 |---|---|---|---|
 | 自分の名前を取得する | `GET /me` | — | `{"name": "山田 太郎"}` |
 | 閲覧できるカテゴリの一覧を取得する | `GET /places` | — | 下の例 |
-| ケース番号からカテゴリを取得する（なければ作成） | `GET /cases/<ケース番号>/place` | — | `{"place_id": 33, "open_url": "/case/A-1001"}` |
+| ケース番号からカテゴリを取得する | `GET /cases/<ケース番号>/place` | — | `{"place_id": 33, "open_url": "/case/A-1001"}` |
 | カテゴリのスレッドの一覧を取得する | `GET /places/<id>/threads?page=1` | — | 下の例 |
 | カテゴリのノートの一覧を取得する | `GET /places/<id>/notes?page=1` | — | 下の例 |
 | スレッド・ノートの投稿を取得する | `GET /threads/<id>?page=1` | — | 下の例 |
@@ -47,7 +47,7 @@
   "places": [
     { "id": 13, "name": "部署", "parent_id": null, "kind": "departments" },
     { "id": 14, "name": "営業", "parent_id": 13, "kind": "department", "department": "営業" },
-    { "id": 32, "name": "案件", "parent_id": null, "kind": "cases" },
+    { "id": 32, "name": "案件", "parent_id": null, "kind": "other" },
     { "id": 33, "name": "A-1001 本社 改装", "parent_id": 32, "kind": "case", "case_number": "A-1001" }
   ]
 }
@@ -57,10 +57,11 @@
 |---|---|
 | `department` | 部署のカテゴリ（`department` に部署名） |
 | `case` | ケースのカテゴリ（`case_number` にケース番号） |
-| `departments` / `cases` | それぞれの親カテゴリ |
+| `departments` | 部署のカテゴリの親カテゴリ |
 | `other` | その他のカテゴリ |
 
-※ 自動で作成するケースのカテゴリ名は、100文字を超える部分を切り捨てます。
+※ `case` は、管理画面で「カテゴリハンドル」に `case-<ケース番号>` を入力したカテゴリです（[管理画面での設定](admin.md)）。ケースのカテゴリは、どの親カテゴリの下にあってもかまいません。
+※ ケース番号からカテゴリを取得する操作は、そのケースのカテゴリがまだ作成されていなければ 404（`not_found`）を返します。Chat Note がカテゴリを作成することはありません。
 
 ### スレッドとノートの一覧の例
 
