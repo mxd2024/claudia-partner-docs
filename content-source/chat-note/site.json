@@ -1,8 +1,8 @@
 {
   "title": "Claudia Partner Chat Note Docs",
   "label": "Chat Note",
-  "revision": 5,
-  "updated": "2026-11-30",
+  "revision": 6,
+  "updated": "2026-12-12",
   "path": "chat-note",
   "base_url": "https://mxd2024.github.io/claudia-partner-docs/",
   "copyright": "© 2026 META X Design. All rights reserved.",
@@ -25,14 +25,14 @@
       "slug": "access",
       "title": "カテゴリと閲覧権限",
       "section": "管理者向け",
-      "summary": "部署とケースのカテゴリと、閲覧権限が自動で設定されるしくみ。",
+      "summary": "カテゴリの種類、グループ、閲覧権限。管理画面で、会社の管理者が設定します。",
       "next": ["admin", "use", "support"]
     },
     {
       "slug": "admin",
       "title": "管理画面での設定",
       "section": "管理者向け",
-      "summary": "カテゴリの作成、権限の設定、カテゴリ名とタグの数の変更、スレッドの移動。",
+      "summary": "カテゴリ（ケースのカテゴリを含む）の作成、権限の設定、グループへのユーザーの追加、カテゴリ名とタグの数の変更、スレッドの移動。",
       "next": ["access", "support"]
     },
     {
