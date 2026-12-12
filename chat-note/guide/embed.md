@@ -1,6 +1,6 @@
 # アプリの画面への埋め込み
 
-社員用アプリなどの画面に、Chat Note を `iframe` で埋め込めます。このページの `chatnote.example.invalid` は説明用の例です。実際の Chat Note の URL は利用開始時にお知らせしますので、実際の値に置き換えてください。
+会社で使うアプリの画面に、Chat Note を `iframe` で埋め込めます。このページの `chatnote.example.invalid` は説明用の例です。実際の Chat Note の URL は利用開始時にお知らせしますので、実際の値に置き換えてください。
 
 ## 埋め込みに使う URL
 
