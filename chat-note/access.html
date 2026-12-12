@@ -5,7 +5,7 @@
 <p>Chat Note のカテゴリ、グループ、閲覧権限は、Chat Note の管理画面で、会社の管理者が設定します。Claudia Partner の基盤とのつながりはサインインだけです（サインインのときに、表示名とメールアドレスを受け取ります）。基盤の役割やケースの担当者は Chat Note に取り込まれないため、基盤で変更しても、Chat Note のカテゴリと閲覧権限は変わりません。</p>
 <p>設定の手順は<a href="admin.html">管理画面での設定</a>を参照してください。</p>
 <h2 id="section-2">カテゴリの種類</h2>
-<div class="table-wrap"><table><thead><tr><th scope="col">カテゴリ</th><th scope="col">内容</th><th scope="col">作成する人</th></tr></thead><tbody><tr><td>部署のカテゴリ</td><td>部署ごとのスレッドとノート</td><td>利用開始のときに、Claudia Partnerサポートが用意します。部署の名前は、そのときに決めます</td></tr><tr><td>ケースのカテゴリ</td><td>ケースごとのスレッドとノート</td><td>会社の管理者が、ケースごとに管理画面で作成します</td></tr><tr><td>そのほかのカテゴリ</td><td>ゲストユーザー（社外取引先など）ごとのカテゴリ、役員だけのカテゴリなど</td><td>会社の管理者が、管理画面で作成します</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th scope="col">カテゴリ</th><th scope="col">内容</th><th scope="col">作成する人</th></tr></thead><tbody><tr><td>部署のカテゴリ</td><td>部署ごとのスレッドとノート</td><td>利用開始のときに、Claudia Partnerサポートが用意します。部署の名前は、そのときに決めます</td></tr><tr><td>ケースのカテゴリ</td><td>ケースごとのスレッドとノート</td><td>会社の管理者が、ケースごとに管理画面で作成します</td></tr><tr><td>そのほかのカテゴリ</td><td>ゲストユーザー（外部）ごとのカテゴリ、役員だけのカテゴリなど</td><td>会社の管理者が、管理画面で作成します</td></tr></tbody></table></div>
 <p>※ ケースのカテゴリは、管理画面で「カテゴリハンドル」に <code>case-&lt;ケース番号&gt;</code> を入力したカテゴリです。アプリの画面から<a href="embed.html">ケース番号で開く</a>ときと、<a href="server-api.html">サーバー用 API</a>でケース番号からカテゴリを取得するときに、このハンドルでカテゴリを探します。アプリと API に渡すのは、ケース番号だけです（<code>case-</code> は付けません）。 ※ まだ作成していないケースを開くと、まだ Chat Note にないことを示すメッセージが表示されます（サーバー用 API では 404）。Chat Note がケースのカテゴリを自動で作成することはありません。</p>
 <h2 id="section-3">グループ</h2>
 <p>閲覧権限は、ユーザーごと、またはグループごとに設定します。</p>
