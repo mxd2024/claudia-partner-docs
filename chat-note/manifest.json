@@ -7,18 +7,18 @@
   "files": {
     "chat-note/access.html": "497f58363bdf5a1cbdf5bd10562f303d927091b1ea1641f3a57a62257bf323ca",
     "chat-note/admin.html": "dc461209bb34f656b04d9a5efc44dbea04daa870f11b5f06f4e080e1e1430096",
-    "chat-note/embed.html": "b7b551df54e8b1fb1800d427b9fcb62794c1379f1dfde4c54ea3bd27e8ba54d0",
+    "chat-note/embed.html": "580ebe479d134f78493dde6051bf38a0b9f6b39e6d370c39d76d5d3612aacab6",
     "chat-note/guide/access.md": "6a531d70d02919131213f6a3d22e4880053a8bb62e9dfd62a98ca8134fcaf3bf",
     "chat-note/guide/admin.md": "a8e94d8e4c79c4a8bd4b92b288065b76600c089ce969544ff8a8d992b4a032f9",
-    "chat-note/guide/embed.md": "958802b0f04e82d449af34c667055d4f4e9fb067e547f8c6bcd1158e1074e7f0",
-    "chat-note/guide/index.md": "22e9301d073f66824d96e9bbbec4f3a38d3f9cc23c2f0ebbf723ad7e6d401780",
+    "chat-note/guide/embed.md": "ed8b5b1567cb66e5f6aef420584c316c32c90c38050d3bc2204565a65e6679bb",
+    "chat-note/guide/index.md": "e457727dbeffc16b49392ce4489f9787889390660104f9ab30fd01ddf1df212b",
     "chat-note/guide/server-api.md": "604103b932b5a2d4c52f3151567f56ce534b32616394b22327c592df3cabb47c",
     "chat-note/guide/support.md": "785307cb8b7ebfc0766b07d08b772ac270a69a4e9280525efcf60efd970dd4f4",
-    "chat-note/guide/use.md": "2a31f5d76e67e4eddd294acffadc8bcd4a80bc80de0b57fd56cfade1a199761d",
-    "chat-note/index.html": "74782aa5f0c94fb361b7194c10a246c508c32897062d13695eead2dd8a81ce13",
-    "chat-note/search-index.json": "68c6bfc7b589181f2e3ab33c72b4f5a0435006f3656c67bcec2935c7f0a8289c",
+    "chat-note/guide/use.md": "f7a3faa0644aa8a80d363d8223d7b6a6d3e823803c571cb62a6a18ab94288dfe",
+    "chat-note/index.html": "32a23fea13343462d9cac34ba4b068ff234f9eb947367b5d5093b82b24d58fc2",
+    "chat-note/search-index.json": "0747cafcc946c72d86536e2d90e877163f911a7553096b5d01e026e5ca0d82bd",
     "chat-note/server-api.html": "11485f3c2e377bc100ddaac152b1af5c15f843f84bb428247a3611d9f42c666a",
     "chat-note/support.html": "bb6623f728749aefa2a08c43714d219a571a417a6d8f105b46b4da270fc94b8e",
-    "chat-note/use.html": "cb19c5fd987c00ddb5b5ea3c937e2d86a4a908ad56b612bf73ec3248e27a35c9"
+    "chat-note/use.html": "fc3b57583cda6fa228cb15487a0c45c50bbf4b6b079934787851841699a152e5"
   }
 }
