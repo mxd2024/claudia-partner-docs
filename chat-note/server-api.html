@@ -20,7 +20,7 @@
   ]
 }</code></pre>
 <div class="table-wrap"><table><thead><tr><th scope="col"><code>kind</code></th><th scope="col">意味</th></tr></thead><tbody><tr><td><code>department</code></td><td>部署のカテゴリ（<code>department</code> に部署名）</td></tr><tr><td><code>case</code></td><td>ケースのカテゴリ（<code>case_number</code> にケース番号）</td></tr><tr><td><code>departments</code></td><td>部署のカテゴリの親カテゴリ</td></tr><tr><td><code>other</code></td><td>その他のカテゴリ</td></tr></tbody></table></div>
-<p>※ <code>case</code> は、会社の管理者が管理画面で作成し、「カテゴリハンドル」に <code>case-&lt;ケース番号&gt;</code> を入力したカテゴリです（<a href="admin.html">管理画面での設定</a>）。閲覧・投稿できるかは、管理画面で設定した権限で決まります。基盤の役割やケースの担当者は使われません。ケースのカテゴリは、どの親カテゴリの下にあってもかまいません。 ※ ケース番号からカテゴリを取得する操作は、そのケースのカテゴリがまだ作成されていなければ 404（<code>not_found</code>）を返します。Chat Note がカテゴリを作成することはありません。</p>
+<p>※ <code>case</code> は、管理者（管理権限を持つ人）が管理画面で作成し、「カテゴリハンドル」に <code>case-&lt;ケース番号&gt;</code> を入力したカテゴリです（<a href="admin.html">管理画面での設定</a>）。閲覧・投稿できるかは、管理画面で設定した権限で決まります。基盤の役割やケースの担当者は使われません。ケースのカテゴリは、どの親カテゴリの下にあってもかまいません。 ※ ケース番号からカテゴリを取得する操作は、そのケースのカテゴリがまだ作成されていなければ 404（<code>not_found</code>）を返します。Chat Note がカテゴリを作成することはありません。</p>
 <h3 id="section-6">スレッドとノートの一覧の例</h3>
 <pre><span class="code-label">json</span><code>{
   &quot;items&quot;: [

@@ -16,7 +16,7 @@ ASSET = '../v0.7/'
 # Words that must not reach these public, generic pages (customer, environment or internal names).
 BLOCKED = ['chatnote-0101', 'claudia-partner.com', 'hub-spa', 'NodeBB', 'nodebb', 'VPS', 'tanto',
            'cp-test1', '9999', 'Codex', 'Astra', 'HQ', 'CHATNOTE_', 'cf-connecting-ip', '_uid',
-           'master', '提供者', '開発者', '環境管理者', 'あなたのアプリ', 'お客様専用アプリ', '社員用アプリ', 'ポータル', 'BFF', 'bgroup', 'bgnet', '社外のユーザー', '社外の人', '社外のグループ']
+           'master', '提供者', '開発者', '環境管理者', 'あなたのアプリ', 'お客様専用アプリ', '社員用アプリ', 'ポータル', 'BFF', 'bgroup', 'bgnet', '社外のユーザー', '社外の人', '社外のグループ', '会社の管理者', '事前に手続き']
 
 
 def wrap(c, page, body):
